@@ -25,30 +25,97 @@
   .games { display:flex; flex-wrap:wrap; gap:8px; }
   .games span { background:var(--soft); border-radius:20px; padding:6px 14px; font-size:.92rem; }
   a { color:var(--accent); }
+  .strip { display:flex; gap:14px; overflow-x:auto; scroll-snap-type:x mandatory; padding:4px 2px 12px; -webkit-overflow-scrolling:touch; }
+  .strip figure { flex:0 0 190px; margin:0; scroll-snap-align:start; text-align:center; }
+  .phone { border:7px solid #171a2b; border-radius:28px; overflow:hidden; background:#0b0f1e; box-shadow:0 8px 22px rgba(10,12,40,.35), inset 0 0 0 1px #3a3f5c; }
+  .phone img { display:block; width:100%; height:auto; }
+  .strip figcaption { color:var(--muted); font-size:.85rem; margin-top:8px; }
+  .safe { border:2px solid #25d0c6; }
+  .stars { color:#ffb547; letter-spacing:2px; }
+  .avg { font-size:1.6rem; font-weight:800; }
+  .review { border-top:1px solid var(--line); padding:12px 0 4px; overflow-wrap:anywhere; }
+  .review b { margin-right:8px; } .review small { color:var(--muted); }
+  .review p { margin:.3rem 0; white-space:pre-line; }
+  [hidden] { display:none !important; }
 </style>
 </head>
 <body>
 <header>
   <div class="logo"><i></i><i></i><i></i><i></i></div>
   <h1>Mini Games Hub</h1>
-  <p>Offline puzzle and arcade games in one app. Free. No ads. No internet needed.</p>
+  <p>Offline puzzle and arcade games in one app. Free. No ads. <span class="without-reviews">No internet needed.</span><span class="with-reviews" hidden>Games play offline.</span></p>
 </header>
 <main>
   <div class="card">
     <a class="btn" href="MiniGamesHub.apk" download>Download for Android (2132 KB)</a>
-    <div class="meta">Version 0.1.0 &middot; Android 8.0 or newer<br>SHA-256: c94bed3e3e4b237c224da4fcd4f293a9056f47859ee28fa4f49cae0d43155be4</div>
+    <div class="meta">Version 0.1.0 &middot; Android 8.0 or newer<br>SHA-256: c94bed3e********43155be4</div>
   </div>
+  <div class="card"><h2>Screenshots</h2>
+    <div class="strip" tabindex="0" aria-label="Screenshots, scroll sideways">
+      <figure><div class="phone"><img src="shots/hub.jpg" alt="Home screen with the list of games" width="480" height="1027"></div><figcaption>All games in one place</figcaption></figure>
+      <figure><div class="phone"><img src="shots/comet.jpg" alt="Comet Path game" width="480" height="1027" loading="lazy"></div><figcaption>Comet Path</figcaption></figure>
+      <figure><div class="phone"><img src="shots/puck.jpg" alt="Puck Clash game" width="480" height="1027" loading="lazy"></div><figcaption>Puck Clash</figcaption></figure>
+      <figure><div class="phone"><img src="shots/triple.jpg" alt="Triple Tile Match game" width="480" height="1027" loading="lazy"></div><figcaption>Triple Tile Match</figcaption></figure>
+      <figure><div class="phone"><img src="shots/water.jpg" alt="Water Sort game" width="480" height="1027" loading="lazy"></div><figcaption>Water Sort</figcaption></figure>
+      <figure><div class="phone"><img src="shots/2048.jpg" alt="2048 game" width="480" height="1027" loading="lazy"></div><figcaption>2048</figcaption></figure>
+    </div></div>
+  <div class="card safe"><h2>&#128274; Your data stays with you</h2>
+    <ul class="without-reviews">
+      <li>The app has <b>no internet permission</b>: it cannot send anything from your phone.</li>
+      <li>No account, no sign-in, no ads, no tracking.</li>
+      <li>Your progress, scores, name and photo are saved only on your phone.</li>
+      <li>You can switch off mobile data and Wi-Fi and play every game.</li>
+    </ul>
+    <ul class="with-reviews" hidden>
+      <li>Every game works <b>fully offline</b>.</li>
+      <li>The app uses the internet <b>only when you send or update a rating and review</b>. After that, switch your net off and keep playing.</li>
+      <li>Only your stars, your review text, the name you type (optional), the app version and a random review number are sent. Your review and name are shown publicly on this page.</li>
+      <li>Your progress, scores, photo, contacts and files are <b>never</b> sent. No account, no ads, no tracking.</li>
+    </ul></div>
   <div class="card"><h2>Games inside</h2>
     <div class="games"><span>Water Sort</span><span>Block Puzzle</span><span>2048</span><span>Memory Match</span><span>Word Guess (English &amp; Hindi)</span><span>Connect Four</span><span>Triple Tile Match</span><span>Sliding Puzzle</span><span>Puck Clash (table hockey)</span><span>Comet Path (rocket mirror puzzle)</span></div>
-    <ul><li>Auto-saves your progress, works fully offline</li><li>Portrait and landscape, on phones and tablets</li><li>Music and sound options, dark and light themes</li><li>English, Hindi and Urdu</li><li>No ads, no accounts, no permissions</li></ul></div>
+    <ul><li>Auto-saves your progress, works fully offline</li><li>Portrait and landscape, on phones and tablets</li><li>Music and sound options, dark and light themes</li><li>English, Hindi and Urdu</li><li>No ads, no accounts, <span class="without-reviews">no permissions</span><span class="with-reviews" hidden>no sensitive permissions</span></li></ul></div>
   <div class="card"><h2>How to install</h2>
     <ol>
       <li>Tap <b>Download</b> and open the file when it finishes.</li>
       <li>If Android asks, allow <b>"Install unknown apps"</b> for your browser (Settings &rarr; Apps &rarr; your browser).</li>
       <li>Tap <b>Install</b>, then open <b>Mini Games Hub</b>.</li>
     </ol>
-    <p style="color:var(--muted);font-size:.92rem">This is a test build shared directly (not from Google Play), so Android shows a standard warning for apps installed this way. The app has no internet access and asks for no permissions. See the <a href="../">privacy policy</a>.</p></div>
+    <p style="color:var(--muted);font-size:.92rem">This is a test build shared directly (not from Google Play), so Android shows a standard warning for apps installed this way. <span class="without-reviews">The app has no internet access and asks for no permissions.</span><span class="with-reviews" hidden>The app uses the internet only to send your review.</span> See the <a href="../">privacy policy</a>.</p></div>
+  <div class="card with-reviews" hidden><h2>Ratings &amp; reviews</h2>
+    <div id="summary">Loading reviews&hellip;</div>
+    <div id="reviews"></div>
+    <p style="color:var(--muted);font-size:.88rem">To write or change a review, open the app: <b>Settings &rarr; Rate &amp; review</b>.</p></div>
   <div class="card"><h2>Feedback</h2><p>Found a bug or have an idea? Write to <a href="mailto:alamanwar367@gmail.com">alamanwar367@gmail.com</a>.</p></div>
 </main>
+<script>
+// Set this to the deployed Apps Script address to switch the reviews on (the app needs the same address).
+const REVIEWS_URL = '';
+if (REVIEWS_URL) {
+  document.querySelectorAll('.with-reviews').forEach(e => e.hidden = false);
+  document.querySelectorAll('.without-reviews').forEach(e => e.hidden = true);
+  const stars = n => '\u2605'.repeat(n) + '\u2606'.repeat(5 - n);
+  const el = (tag, text, cls) => { const e = document.createElement(tag); e.textContent = text; if (cls) e.className = cls; return e; };
+  const summary = document.getElementById('summary');
+  // Always ask the server again, so the list is up to date every time the page is opened.
+  fetch(REVIEWS_URL + '?action=list&t=' + Date.now(), { cache: 'no-store' })
+    .then(r => r.json())
+    .then(data => {
+      const list = data.reviews;
+      summary.textContent = '';
+      if (!list.length) { summary.textContent = 'No reviews yet. Be the first!'; return; }
+      const avg = list.reduce((sum, r) => sum + r.rating, 0) / list.length;
+      summary.append(el('span', avg.toFixed(1) + ' ', 'avg'), el('span', stars(Math.round(avg)), 'stars'),
+        el('span', ' \u00b7 ' + list.length + (list.length === 1 ? ' review' : ' reviews')));
+      for (const r of list) {
+        const card = el('div', '', 'review');
+        card.append(el('b', r.name || 'Player'), el('span', stars(r.rating), 'stars'),
+          el('p', r.text), el('small', r.date + (r.edited ? ' \u00b7 edited' : '')));
+        document.getElementById('reviews').append(card);
+      }
+    })
+    .catch(() => { summary.textContent = 'Reviews could not be loaded. Check your internet and reload the page.'; });
+}
+</script>
 </body>
 </html>
