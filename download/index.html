@@ -47,8 +47,8 @@
 </header>
 <main>
   <div class="card">
-    <a class="btn" href="MiniGamesHub.apk" download>Download for Android (2132 KB)</a>
-    <div class="meta">Version 0.1.0 &middot; Android 8.0 or newer<br>SHA-256: c94bed3e********43155be4</div>
+    <a class="btn" href="MiniGamesHub.apk" download>Download for Android (2164 KB)</a>
+    <div class="meta">Version 0.1.0 &middot; Android 8.0 or newer<br>SHA-256: bdea662e********a0e5543a</div>
   </div>
   <div class="card"><h2>Screenshots</h2>
     <div class="strip" tabindex="0" aria-label="Screenshots, scroll sideways">
@@ -69,7 +69,7 @@
     <ul class="with-reviews" hidden>
       <li>Every game works <b>fully offline</b>.</li>
       <li>The app uses the internet <b>only when you send or update a rating and review</b>. After that, switch your net off and keep playing.</li>
-      <li>Only your stars, your review text, the name you type (optional), the app version and a random review number are sent. Your review and name are shown publicly on this page.</li>
+      <li>Only your stars, your review text, your name, the app version and a random review number are sent. Your review and name are shown publicly on this page.</li>
       <li>Your progress, scores, photo, contacts and files are <b>never</b> sent. No account, no ads, no tracking.</li>
     </ul></div>
   <div class="card"><h2>Games inside</h2>
@@ -90,7 +90,7 @@
 </main>
 <script>
 // Set this to the deployed Apps Script address to switch the reviews on (the app needs the same address).
-const REVIEWS_URL = '';
+const REVIEWS_URL = 'https://script.google.com/macros/s/AKfycbzAXwRvWaJhhAMeLPIzjcO2OPjWTfcNiFlWZ5KoASXGhVKTsSG3Ybg7UG0sdMo0b04m/exec';
 if (REVIEWS_URL) {
   document.querySelectorAll('.with-reviews').forEach(e => e.hidden = false);
   document.querySelectorAll('.without-reviews').forEach(e => e.hidden = true);
